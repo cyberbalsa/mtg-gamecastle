@@ -18,6 +18,8 @@ The individual STEP files open in print position, with the base floor down and t
 
 ## Paper labels
 
-Print the blank PDF at 100% and check the 50 mm line with a ruler. Cut two 48 × 24 mm inserts per box. With the lid off, slip one into each pocket from the top. To add deck names or mana symbols, open `insert-template.html` in your browser. It works offline. [Download the blank label sheet (PDF)](https://github.com/cyberbalsa/mtg-gamecastle/releases/download/v13/blank-labels-48x24mm.pdf) · [Download the label editor (HTML)](https://github.com/cyberbalsa/mtg-gamecastle/releases/download/v13/insert-template.html)
+Use the label editor to add deck names and mana symbols, or print the blank sheet and write them by hand. [Open the label editor](https://cyberbalsa.github.io/mtg-gamecastle/) · [Blank label sheet (PDF)](https://github.com/cyberbalsa/mtg-gamecastle/releases/download/v13/blank-labels-48x24mm.pdf) · [Offline editor (HTML)](https://github.com/cyberbalsa/mtg-gamecastle/releases/download/v13/insert-template.html)
+
+Print at 100% and check the 50 mm line with a ruler. Cut two 48 × 24 mm inserts per box. With the lid off, slip one into each pocket from the top.
 
 [MIT license](LICENSE)
